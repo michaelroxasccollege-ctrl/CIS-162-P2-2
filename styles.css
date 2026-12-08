@@ -1,0 +1,124 @@
+/* Colors: pink #ff66aa, dark gray #1c1719, gray #2e2a2c, white #ffffff */
+
+body {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #1c1719;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Header and nav */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  border-bottom: 4px solid #ff66aa;
+  background-color: #2e2a2c;
+}
+
+h1 {
+  color: #ff66aa;
+}
+
+nav ul {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav li + li {
+  border-left: 1px solid #ff66aa;
+}
+
+nav a {
+  display: block;
+  padding: 8px 18px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: #ff66aa;
+  color: #1c1719;
+}
+
+/* Main content */
+main {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 220px;
+  border: 2px solid #ff66aa;
+  background-color: #2e2a2c;
+}
+
+.welcome,
+.explore {
+  text-align: center;
+  border-bottom: 1px solid #ff66aa;
+  padding-bottom: 12px;
+}
+
+h2 {
+  color: #ff66aa;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.card {
+  flex: 1;
+}
+
+.box {
+  height: 110px;
+  border: 2px solid #ff66aa;
+  background-color: #2e2a2c;
+}
+
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+  padding: 0 20px;
+  background-color: #2e2a2c;
+}
+
+.about a {
+  padding: 12px 20px;
+  border-radius: 6px;
+  background-color: #ff66aa;
+  color: #1c1719;
+  text-decoration: none;
+}
+
+/* Footer */
+footer {
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+  border-top: 4px solid #ff66aa;
+  background-color: #2e2a2c;
+}
+
+footer a {
+  padding: 0 16px;
+  color: #ffffff;
+}
+
+footer a + a {
+  border-left: 1px solid #ff66aa;
+}
